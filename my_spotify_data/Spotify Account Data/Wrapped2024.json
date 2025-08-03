@@ -1,0 +1,133 @@
+{
+  "topArtists": {
+    "numUniqueArtists": 531,
+    "topArtists": [
+      {
+        "artistUri": "spotify:artist:3rt96VXGtEgD4uSOJ6B69H"
+      },
+      {
+        "artistUri": "spotify:artist:3Xd2WSaNywx5gn1pgRPFjF"
+      },
+      {
+        "artistUri": "spotify:artist:3hteYQFiMFbJY7wS0xDymP"
+      },
+      {
+        "artistUri": "spotify:artist:2CXwRGFTYdcEAI44NT7qDR"
+      },
+      {
+        "artistUri": "spotify:artist:4fVQieL685dgYwFDrcYxsz"
+      }
+    ],
+    "topArtistMilliseconds": 122098608,
+    "topArtistFanPercentage": 7.075957E-5
+  },
+  "topPodcasts": {
+    "topPodcastsUri": [
+    ],
+    "topPodcastPercentage": 0.0,
+    "totalPodcastMilliseconds": 77848
+  },
+  "topTracks": {
+    "topTracks": [
+      "spotify:track:7Aeflv4iLefuYxGHYVfhA1",
+      "spotify:track:3tw38CkaOgncThUwXO80NO",
+      "spotify:track:6TxrU9ldAkoESfGOEuYEqR",
+      "spotify:track:4wHkfOTO5XpTrVn1bHxR18",
+      "spotify:track:14ttivyM8Dj0xichnst1Vd"
+    ],
+    "topTrackPlayCount": 652,
+    "topTrackFirstPlayedDate": "2024-03-16",
+    "distinctTracksPlayed": 605
+  },
+  "yearlyMetrics": {
+    "totalMsListened": 2528873132,
+    "mostListenedDay": "2024-03-13",
+    "mostListenedDayMinutes": 665.2132,
+    "percentGreaterThanWorldwideUsers": 93.738945
+  },
+  "musicEvolution": {
+    "eras": [
+      {
+        "key": "0",
+        "peakMonth": 1,
+        "color": "blue",
+        "genre": "lo-fi",
+        "mood": "chill",
+        "descriptor": "slowed + reverb",
+        "pivotalArtists": [
+          "spotify:artist:1Jb6G3tqFVIF9nzXbsCeJh",
+          "spotify:artist:5DDsxWPT3cel3BxAC5oAvZ",
+          "spotify:artist:7bu8C15Ld4r5igbssZ3b1O"
+        ],
+        "tracks": [
+          {
+            "trackName": "Isolated",
+            "trackUri": "spotify:track:5zTIzfv79UxGIHz6UiYDfh"
+          },
+          {
+            "trackName": "Raptures of Lovers",
+            "trackUri": "spotify:track:5LVNJBR0H9HboQpWIWBYxd"
+          },
+          {
+            "trackName": "Serene Moments",
+            "trackUri": "spotify:track:3O0cNQjhjzwfbjLn6qzwmS"
+          }
+        ]
+      },
+      {
+        "key": "1",
+        "peakMonth": 2,
+        "color": "yellow-green",
+        "genre": "shoegaze",
+        "mood": "witchy",
+        "descriptor": "rock-ish",
+        "pivotalArtists": [
+          "spotify:artist:2Q0rAyTIfdTUwDt8jpEpv0",
+          "spotify:artist:0qZyvjwZauLmrobrpJmvib",
+          "spotify:artist:4MrQDA45Gd0llLrwFUzimG"
+        ],
+        "tracks": [
+          {
+            "trackName": "savior",
+            "trackUri": "spotify:track:7yhjthPbdWdpak70W6QwJQ"
+          },
+          {
+            "trackName": "Acid",
+            "trackUri": "spotify:track:5VbvMvs7NNKij7xVNsC1V5"
+          },
+          {
+            "trackName": "Scattered (Instrumental)",
+            "trackUri": "spotify:track:5vv9RL9sJv7Sw5uN3u21pH"
+          }
+        ]
+      },
+      {
+        "key": "2",
+        "peakMonth": 3,
+        "color": "red-yellow",
+        "genre": "phonk",
+        "mood": "academic",
+        "descriptor": "catwalk",
+        "pivotalArtists": [
+          "spotify:artist:3rt96VXGtEgD4uSOJ6B69H",
+          "spotify:artist:3Xd2WSaNywx5gn1pgRPFjF",
+          "spotify:artist:3yn6fs9MkW1i4V3S2G8Dxs"
+        ],
+        "tracks": [
+          {
+            "trackName": "Ultra Vuk - Slowed+Reverb",
+            "trackUri": "spotify:track:7Aeflv4iLefuYxGHYVfhA1"
+          },
+          {
+            "trackName": "Dream Space",
+            "trackUri": "spotify:track:4wHkfOTO5XpTrVn1bHxR18"
+          },
+          {
+            "trackName": "MONTAGEM DIAMANTE ROSA - SLOWED",
+            "trackUri": "spotify:track:6fdjPVlCwFryREAsmRHy4C"
+          }
+        ]
+      }
+    ]
+  }
+}

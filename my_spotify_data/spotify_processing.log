@@ -1,0 +1,117 @@
+2025-03-16 11:55:30,247 - INFO - Starting processing for folder: C:\Users\arsur\OneDrive\Documents\project\my_spotify_data
+2025-03-16 11:55:30,248 - WARNING - 'spotify_history_0.json' not found in folder
+2025-03-16 11:55:30,249 - WARNING - 'spotify_history_1.json' not found in folder
+2025-03-16 11:55:30,249 - ERROR - No history files loaded. Aborting.
+2025-03-16 11:57:25,245 - INFO - Starting processing for folder: C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data
+2025-03-16 11:57:25,295 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json'
+2025-03-16 11:57:25,387 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json' with 10000 rows
+2025-03-16 11:57:25,428 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json'
+2025-03-16 11:57:25,487 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json' with 9162 rows
+2025-03-16 11:57:25,490 - INFO - Combined history: 19162 rows
+2025-03-16 11:57:25,496 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json'
+2025-03-16 11:57:25,506 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json' with 618 tracks
+2025-03-16 12:00:20,842 - INFO - Starting processing for folder: C:\Users\arsur\OneDrive\Documents\project\my_spotify_data
+2025-03-16 12:00:20,843 - WARNING - 'StreamingHistory_music_0.json' not found in folder
+2025-03-16 12:00:20,843 - WARNING - 'StreamingHistory_music_1.json' not found in folder
+2025-03-16 12:00:20,844 - ERROR - No history files loaded. Aborting.
+2025-03-16 12:00:35,362 - INFO - Starting processing for folder: C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data
+2025-03-16 12:00:35,404 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json'
+2025-03-16 12:00:35,506 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json' with 10000 rows
+2025-03-16 12:00:35,544 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json'
+2025-03-16 12:00:35,623 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json' with 9162 rows
+2025-03-16 12:00:35,632 - INFO - Combined history: 19162 rows
+2025-03-16 12:00:35,638 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json'
+2025-03-16 12:00:35,646 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json' with 618 tracks
+2025-03-16 12:00:35,687 - INFO - Enriched with YourLibrary: 618 tracks
+2025-03-16 12:00:35,758 - ERROR - Failed to save Excel file: No module named 'openpyxl'
+2025-03-16 12:01:15,846 - INFO - Starting processing for folder: C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data
+2025-03-16 12:01:15,862 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json'
+2025-03-16 12:01:15,896 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json' with 10000 rows
+2025-03-16 12:01:15,910 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json'
+2025-03-16 12:01:15,935 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json' with 9162 rows
+2025-03-16 12:01:15,937 - INFO - Combined history: 19162 rows
+2025-03-16 12:01:15,940 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json'
+2025-03-16 12:01:15,942 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json' with 618 tracks
+2025-03-16 12:01:15,957 - INFO - Enriched with YourLibrary: 618 tracks
+2025-03-16 12:01:25,267 - INFO - Data saved to 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\combined_spotify_history.xlsx'
+2025-03-16 12:01:25,288 - INFO - Final stats - Rows: 18853, Columns: ['spotify_track_uri', 'ts', 'platform', 'ms_played', 'track_name', 'artist_name', 'album_name', 'reason_start', 'reason_end', 'shuffle', 'skipped']
+2025-03-16 12:06:37,762 - INFO - Starting processing for folder: C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data
+2025-03-16 12:06:37,773 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json'
+2025-03-16 12:06:37,792 - INFO - Columns in 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json': ['endTime', 'artistName', 'trackName', 'msPlayed']
+2025-03-16 12:06:37,799 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json' with 10000 rows
+2025-03-16 12:06:37,808 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json'
+2025-03-16 12:06:37,828 - INFO - Columns in 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json': ['endTime', 'artistName', 'trackName', 'msPlayed']
+2025-03-16 12:06:37,834 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json' with 9162 rows
+2025-03-16 12:06:37,836 - INFO - Combined history: 19162 rows
+2025-03-16 12:06:37,838 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json'
+2025-03-16 12:06:37,840 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json' with 618 tracks
+2025-03-16 12:06:37,851 - INFO - Enriched with YourLibrary: 618 tracks
+2025-03-16 12:06:41,200 - INFO - Data saved to 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\combined_spotify_history.xlsx'
+2025-03-16 12:06:41,207 - INFO - Final stats - Rows: 18853, Columns: ['spotify_track_uri', 'ts', 'platform', 'ms_played', 'track_name', 'artist_name', 'album_name', 'reason_start', 'reason_end', 'shuffle', 'skipped']
+2025-03-16 12:08:54,591 - INFO - Starting processing for folder: C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data
+2025-03-16 12:08:54,605 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json'
+2025-03-16 12:08:54,623 - INFO - Columns in 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json': ['endTime', 'artistName', 'trackName', 'msPlayed']
+2025-03-16 12:08:54,630 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json' with 10000 rows
+2025-03-16 12:08:54,640 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json'
+2025-03-16 12:08:54,656 - INFO - Columns in 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json': ['endTime', 'artistName', 'trackName', 'msPlayed']
+2025-03-16 12:08:54,663 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json' with 9162 rows
+2025-03-16 12:08:54,664 - INFO - Combined history: 19162 rows
+2025-03-16 12:08:54,666 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json'
+2025-03-16 12:08:54,668 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json' with 618 tracks
+2025-03-16 12:08:54,679 - INFO - Enriched with YourLibrary: 618 tracks
+2025-03-16 12:08:54,694 - INFO - Imputed 'platform' with mode: unknown
+2025-03-16 12:08:54,695 - INFO - Imputed 'reason_start' with mode: unknown
+2025-03-16 12:08:54,697 - INFO - Imputed 'reason_end' with mode: unknown
+2025-03-16 12:08:54,699 - INFO - Imputed 'shuffle' with mode: unknown
+2025-03-16 12:08:54,701 - INFO - Imputed 'skipped' with mode: unknown
+2025-03-16 12:08:54,704 - INFO - Imputed 'ms_played' with median: 129880.0
+2025-03-16 12:08:54,706 - INFO - Imputed 'track_name' with 'Unknown'
+2025-03-16 12:08:54,707 - INFO - Imputed 'artist_name' with 'Unknown'
+2025-03-16 12:08:54,709 - INFO - Imputed 'album_name' with 'Unknown'
+2025-03-16 12:08:54,710 - INFO - Imputed 'spotify_track_uri' with 'Unknown'
+2025-03-16 12:08:54,983 - ERROR - Failed to save Excel file: [Errno 13] Permission denied: 'C:\\Users\\arsur\\OneDrive\\Documents\\project\\my_spotify_data\\Spotify Account Data\\combined_spotify_history.xlsx'
+2025-03-16 12:09:56,075 - INFO - Starting processing for folder: C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data
+2025-03-16 12:09:56,089 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json'
+2025-03-16 12:09:56,111 - INFO - Columns in 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json': ['endTime', 'artistName', 'trackName', 'msPlayed']
+2025-03-16 12:09:56,120 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json' with 10000 rows
+2025-03-16 12:09:56,131 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json'
+2025-03-16 12:09:56,152 - INFO - Columns in 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json': ['endTime', 'artistName', 'trackName', 'msPlayed']
+2025-03-16 12:09:56,158 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json' with 9162 rows
+2025-03-16 12:09:56,159 - INFO - Combined history: 19162 rows
+2025-03-16 12:09:56,161 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json'
+2025-03-16 12:09:56,163 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json' with 618 tracks
+2025-03-16 12:09:56,173 - INFO - Enriched with YourLibrary: 618 tracks
+2025-03-16 12:09:56,177 - INFO - Imputed 'platform' with mode: unknown
+2025-03-16 12:09:56,179 - INFO - Imputed 'reason_start' with mode: unknown
+2025-03-16 12:09:56,181 - INFO - Imputed 'reason_end' with mode: unknown
+2025-03-16 12:09:56,182 - INFO - Imputed 'shuffle' with mode: unknown
+2025-03-16 12:09:56,184 - INFO - Imputed 'skipped' with mode: unknown
+2025-03-16 12:09:56,184 - INFO - Imputed 'ms_played' with median: 129880.0
+2025-03-16 12:09:56,186 - INFO - Imputed 'track_name' with 'Unknown'
+2025-03-16 12:09:56,188 - INFO - Imputed 'artist_name' with 'Unknown'
+2025-03-16 12:09:56,189 - INFO - Imputed 'album_name' with 'Unknown'
+2025-03-16 12:09:56,190 - INFO - Imputed 'spotify_track_uri' with 'Unknown'
+2025-03-16 12:09:56,473 - ERROR - Failed to save Excel file: [Errno 13] Permission denied: 'C:\\Users\\arsur\\OneDrive\\Documents\\project\\my_spotify_data\\Spotify Account Data\\combined_spotify_history.xlsx'
+2025-03-16 12:11:19,679 - INFO - Starting processing for folder: C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data
+2025-03-16 12:11:19,694 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json'
+2025-03-16 12:11:19,718 - INFO - Columns in 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json': ['endTime', 'artistName', 'trackName', 'msPlayed']
+2025-03-16 12:11:19,732 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_0.json' with 10000 rows
+2025-03-16 12:11:19,756 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json'
+2025-03-16 12:11:19,789 - INFO - Columns in 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json': ['endTime', 'artistName', 'trackName', 'msPlayed']
+2025-03-16 12:11:19,795 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\StreamingHistory_music_1.json' with 9162 rows
+2025-03-16 12:11:19,797 - INFO - Combined history: 19162 rows
+2025-03-16 12:11:19,801 - INFO - Successfully loaded 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json'
+2025-03-16 12:11:19,807 - INFO - Processed 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\YourLibrary.json' with 618 tracks
+2025-03-16 12:11:19,826 - INFO - Enriched with YourLibrary: 618 tracks
+2025-03-16 12:11:19,836 - INFO - Imputed 'platform' with mode: unknown
+2025-03-16 12:11:19,841 - INFO - Imputed 'reason_start' with mode: unknown
+2025-03-16 12:11:19,844 - INFO - Imputed 'reason_end' with mode: unknown
+2025-03-16 12:11:19,848 - INFO - Imputed 'shuffle' with mode: unknown
+2025-03-16 12:11:19,852 - INFO - Imputed 'skipped' with mode: unknown
+2025-03-16 12:11:19,853 - INFO - Imputed 'ms_played' with median: 129880.0
+2025-03-16 12:11:19,857 - INFO - Imputed 'track_name' with 'Unknown'
+2025-03-16 12:11:19,859 - INFO - Imputed 'artist_name' with 'Unknown'
+2025-03-16 12:11:19,862 - INFO - Imputed 'album_name' with 'Unknown'
+2025-03-16 12:11:19,865 - INFO - Imputed 'spotify_track_uri' with 'Unknown'
+2025-03-16 12:11:23,754 - INFO - Data saved to 'C:\Users\arsur\OneDrive\Documents\project\my_spotify_data\Spotify Account Data\combined_spotify_history.xlsx'
+2025-03-16 12:11:23,762 - INFO - Final stats - Rows: 18853, Columns: ['spotify_track_uri', 'ts', 'platform', 'ms_played', 'track_name', 'artist_name', 'album_name', 'reason_start', 'reason_end', 'shuffle', 'skipped']

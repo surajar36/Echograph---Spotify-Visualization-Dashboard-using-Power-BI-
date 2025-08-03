@@ -1,0 +1,1889 @@
+{
+  "stats": [
+    {
+      "date": "2025-02",
+      "streamCount": 985,
+      "secondsPlayed": 163800,
+      "topTracks": [
+        {
+          "name": "Breakin' Dishes",
+          "streamCount": 72,
+          "secondsPlayed": 13846
+        },
+        {
+          "name": "Protection Charm",
+          "streamCount": 36,
+          "secondsPlayed": 5354
+        },
+        {
+          "name": "Pinwheel",
+          "streamCount": 33,
+          "secondsPlayed": 4513
+        },
+        {
+          "name": "Under Your Spell (Slowed + Reverb)",
+          "streamCount": 25,
+          "secondsPlayed": 7167
+        },
+        {
+          "name": "Breathe",
+          "streamCount": 23,
+          "secondsPlayed": 3487
+        },
+        {
+          "name": "Crisis",
+          "streamCount": 20,
+          "secondsPlayed": 3798
+        },
+        {
+          "name": "Quantum Mechanics",
+          "streamCount": 19,
+          "secondsPlayed": 2349
+        },
+        {
+          "name": "Just Dance",
+          "streamCount": 19,
+          "secondsPlayed": 4654
+        },
+        {
+          "name": "Where Is My Mind? - 2007 Remaster",
+          "streamCount": 17,
+          "secondsPlayed": 3246
+        },
+        {
+          "name": "Love For You",
+          "streamCount": 17,
+          "secondsPlayed": 2783
+        }
+      ],
+      "topArtists": [
+        {
+          "name": "Rihanna",
+          "streamCount": 72,
+          "secondsPlayed": 13846
+        },
+        {
+          "name": "Yeat",
+          "streamCount": 38,
+          "secondsPlayed": 4941
+        },
+        {
+          "name": "acecore",
+          "streamCount": 36,
+          "secondsPlayed": 5354
+        },
+        {
+          "name": "Volker Bertelmann",
+          "streamCount": 33,
+          "secondsPlayed": 4513
+        },
+        {
+          "name": "perez ryan",
+          "streamCount": 25,
+          "secondsPlayed": 7167
+        },
+        {
+          "name": "Woodberry",
+          "streamCount": 20,
+          "secondsPlayed": 3798
+        },
+        {
+          "name": "Lady Gaga",
+          "streamCount": 19,
+          "secondsPlayed": 4654
+        },
+        {
+          "name": "Ludwig Göransson",
+          "streamCount": 19,
+          "secondsPlayed": 2349
+        },
+        {
+          "name": "Home",
+          "streamCount": 18,
+          "secondsPlayed": 3649
+        },
+        {
+          "name": "KOHTA YAMAMOTO",
+          "streamCount": 17,
+          "secondsPlayed": 3899
+        }
+      ],
+      "topGenres": [
+        {
+          "name": "phonk",
+          "streamCount": 165,
+          "secondsPlayed": 28352
+        },
+        {
+          "name": "pop",
+          "streamCount": 35,
+          "secondsPlayed": 20275
+        },
+        {
+          "name": "lo-fi",
+          "streamCount": 82,
+          "secondsPlayed": 13536
+        },
+        {
+          "name": "synthwave",
+          "streamCount": 48,
+          "secondsPlayed": 11081
+        },
+        {
+          "name": "indie",
+          "streamCount": 42,
+          "secondsPlayed": 9854
+        },
+        {
+          "name": "lo-fi beats",
+          "streamCount": 58,
+          "secondsPlayed": 9686
+        },
+        {
+          "name": "brazilian funk",
+          "streamCount": 59,
+          "secondsPlayed": 9584
+        },
+        {
+          "name": "chill beats",
+          "streamCount": 49,
+          "secondsPlayed": 9185
+        },
+        {
+          "name": "electronic",
+          "streamCount": 52,
+          "secondsPlayed": 9023
+        }
+      ],
+      "timeOfDayStats": [
+        {
+          "period": "late_evening",
+          "secondsPlayed": 21728
+        },
+        {
+          "period": "afternoon",
+          "secondsPlayed": 56943
+        },
+        {
+          "period": "morning",
+          "secondsPlayed": 31106
+        },
+        {
+          "period": "evening",
+          "secondsPlayed": 38639
+        },
+        {
+          "period": "early_morning",
+          "secondsPlayed": 11327
+        },
+        {
+          "period": "night",
+          "secondsPlayed": 4025
+        }
+      ]
+    },
+    {
+      "date": "2025-01",
+      "streamCount": 1405,
+      "secondsPlayed": 237732,
+      "topTracks": [
+        {
+          "name": "Breakin' Dishes",
+          "streamCount": 81,
+          "secondsPlayed": 16089
+        },
+        {
+          "name": "Under Your Spell (Slowed + Reverb)",
+          "streamCount": 47,
+          "secondsPlayed": 14478
+        },
+        {
+          "name": "See You Again (feat. Kali Uchis)",
+          "streamCount": 32,
+          "secondsPlayed": 4777
+        },
+        {
+          "name": "We Are The People",
+          "streamCount": 29,
+          "secondsPlayed": 5951
+        },
+        {
+          "name": "Canon Event",
+          "streamCount": 29,
+          "secondsPlayed": 9454
+        },
+        {
+          "name": "CRAZY (Slowed + Reverb ver.)",
+          "streamCount": 25,
+          "secondsPlayed": 4846
+        },
+        {
+          "name": "Want To Love - Just Raw",
+          "streamCount": 23,
+          "secondsPlayed": 1753
+        },
+        {
+          "name": "if god didnt want us to snort worms he wouldn't have made them cylindrical!",
+          "streamCount": 23,
+          "secondsPlayed": 1316
+        },
+        {
+          "name": "シアワセ",
+          "streamCount": 21,
+          "secondsPlayed": 5077
+        },
+        {
+          "name": "New Jeans - Jersey Club - Slowed Down",
+          "streamCount": 20,
+          "secondsPlayed": 2120
+        }
+      ],
+      "topArtists": [
+        {
+          "name": "Rihanna",
+          "streamCount": 81,
+          "secondsPlayed": 16089
+        },
+        {
+          "name": "perez ryan",
+          "streamCount": 47,
+          "secondsPlayed": 14478
+        },
+        {
+          "name": "Tyler, The Creator",
+          "streamCount": 32,
+          "secondsPlayed": 4777
+        },
+        {
+          "name": "Daniel Pemberton",
+          "streamCount": 29,
+          "secondsPlayed": 9454
+        },
+        {
+          "name": "Empire Of The Sun",
+          "streamCount": 29,
+          "secondsPlayed": 5951
+        },
+        {
+          "name": "KOHTA YAMAMOTO",
+          "streamCount": 26,
+          "secondsPlayed": 5485
+        },
+        {
+          "name": "oDDling",
+          "streamCount": 26,
+          "secondsPlayed": 5661
+        },
+        {
+          "name": "LE SSERAFIM",
+          "streamCount": 25,
+          "secondsPlayed": 4846
+        },
+        {
+          "name": "EVILDXER",
+          "streamCount": 24,
+          "secondsPlayed": 2197
+        },
+        {
+          "name": "Ludwig Göransson",
+          "streamCount": 23,
+          "secondsPlayed": 3901
+        }
+      ],
+      "topGenres": [
+        {
+          "name": "phonk",
+          "streamCount": 256,
+          "secondsPlayed": 41970
+        },
+        {
+          "name": "lo-fi",
+          "streamCount": 133,
+          "secondsPlayed": 33460
+        },
+        {
+          "name": "synthwave",
+          "streamCount": 103,
+          "secondsPlayed": 32324
+        },
+        {
+          "name": "chillwave",
+          "streamCount": 87,
+          "secondsPlayed": 27680
+        },
+        {
+          "name": "vaporwave",
+          "streamCount": 85,
+          "secondsPlayed": 27004
+        },
+        {
+          "name": "lo-fi beats",
+          "streamCount": 98,
+          "secondsPlayed": 25882
+        },
+        {
+          "name": "chill beats",
+          "streamCount": 82,
+          "secondsPlayed": 23912
+        },
+        {
+          "name": "lo-fi chill",
+          "streamCount": 72,
+          "secondsPlayed": 22523
+        },
+        {
+          "name": "brazilian funk",
+          "streamCount": 114,
+          "secondsPlayed": 18707
+        },
+        {
+          "name": "electronic",
+          "streamCount": 65,
+          "secondsPlayed": 18062
+        }
+      ],
+      "timeOfDayStats": [
+        {
+          "period": "late_evening",
+          "secondsPlayed": 16041
+        },
+        {
+          "period": "afternoon",
+          "secondsPlayed": 56816
+        },
+        {
+          "period": "morning",
+          "secondsPlayed": 73851
+        },
+        {
+          "period": "evening",
+          "secondsPlayed": 55068
+        },
+        {
+          "period": "early_morning",
+          "secondsPlayed": 13178
+        },
+        {
+          "period": "night",
+          "secondsPlayed": 22741
+        }
+      ]
+    },
+    {
+      "date": "2024-12",
+      "streamCount": 1048,
+      "secondsPlayed": 184443,
+      "topTracks": [
+        {
+          "name": "Under Your Spell",
+          "streamCount": 86,
+          "secondsPlayed": 16594
+        },
+        {
+          "name": "オトノケ - Otonoke",
+          "streamCount": 66,
+          "secondsPlayed": 11411
+        },
+        {
+          "name": "Washing Machine Heart",
+          "streamCount": 42,
+          "secondsPlayed": 5225
+        },
+        {
+          "name": "Timeless (feat. Playboi Carti)",
+          "streamCount": 31,
+          "secondsPlayed": 7362
+        },
+        {
+          "name": "i like the way you kiss me - slowed down",
+          "streamCount": 25,
+          "secondsPlayed": 4427
+        },
+        {
+          "name": "Divine Failure",
+          "streamCount": 23,
+          "secondsPlayed": 3601
+        },
+        {
+          "name": "Reverie",
+          "streamCount": 23,
+          "secondsPlayed": 5328
+        },
+        {
+          "name": "✻H+3+ЯД✻7luCJIo0T6... (second drop + super slowed)",
+          "streamCount": 20,
+          "secondsPlayed": 2325
+        },
+        {
+          "name": "Alternative Outro",
+          "streamCount": 19,
+          "secondsPlayed": 4608
+        },
+        {
+          "name": "Cuando se te moja la tarea 2 - Super Slowed",
+          "streamCount": 17,
+          "secondsPlayed": 3925
+        }
+      ],
+      "topArtists": [
+        {
+          "name": "Snow Strippers",
+          "streamCount": 86,
+          "secondsPlayed": 16594
+        },
+        {
+          "name": "Creepy Nuts",
+          "streamCount": 66,
+          "secondsPlayed": 11411
+        },
+        {
+          "name": "Mitski",
+          "streamCount": 42,
+          "secondsPlayed": 5225
+        },
+        {
+          "name": "Home",
+          "streamCount": 33,
+          "secondsPlayed": 6792
+        },
+        {
+          "name": "The Weeknd",
+          "streamCount": 31,
+          "secondsPlayed": 7362
+        },
+        {
+          "name": "KOHTA YAMAMOTO",
+          "streamCount": 30,
+          "secondsPlayed": 6164
+        },
+        {
+          "name": "mikeeysmind",
+          "streamCount": 26,
+          "secondsPlayed": 4347
+        },
+        {
+          "name": "10X",
+          "streamCount": 25,
+          "secondsPlayed": 4427
+        },
+        {
+          "name": "Laevi",
+          "streamCount": 29,
+          "secondsPlayed": 3630
+        },
+        {
+          "name": "oDDling",
+          "streamCount": 23,
+          "secondsPlayed": 5328
+        }
+      ],
+      "topGenres": [
+        {
+          "name": "phonk",
+          "streamCount": 186,
+          "secondsPlayed": 32006
+        },
+        {
+          "name": "lo-fi",
+          "streamCount": 134,
+          "secondsPlayed": 28095
+        },
+        {
+          "name": "synthwave",
+          "streamCount": 83,
+          "secondsPlayed": 21437
+        },
+        {
+          "name": "anime",
+          "streamCount": 58,
+          "secondsPlayed": 21199
+        },
+        {
+          "name": "chill beats",
+          "streamCount": 84,
+          "secondsPlayed": 19687
+        },
+        {
+          "name": "lo-fi beats",
+          "streamCount": 92,
+          "secondsPlayed": 19419
+        },
+        {
+          "name": "chillwave",
+          "streamCount": 70,
+          "secondsPlayed": 19034
+        },
+        {
+          "name": "vaporwave",
+          "streamCount": 65,
+          "secondsPlayed": 17658
+        },
+        {
+          "name": "breakcore",
+          "streamCount": 27,
+          "secondsPlayed": 17137
+        },
+        {
+          "name": "hyperpop",
+          "streamCount": 25,
+          "secondsPlayed": 16860
+        }
+      ],
+      "timeOfDayStats": [
+        {
+          "period": "late_evening",
+          "secondsPlayed": 20379
+        },
+        {
+          "period": "afternoon",
+          "secondsPlayed": 44912
+        },
+        {
+          "period": "morning",
+          "secondsPlayed": 32625
+        },
+        {
+          "period": "evening",
+          "secondsPlayed": 56897
+        },
+        {
+          "period": "early_morning",
+          "secondsPlayed": 17500
+        },
+        {
+          "period": "night",
+          "secondsPlayed": 12090
+        }
+      ]
+    },
+    {
+      "date": "2024-11",
+      "streamCount": 1141,
+      "secondsPlayed": 192669,
+      "topTracks": [
+        {
+          "name": "Ever Now",
+          "streamCount": 76,
+          "secondsPlayed": 7121
+        },
+        {
+          "name": "✻H+3+ЯД✻7luCJIo0T6... (second drop + super slowed)",
+          "streamCount": 55,
+          "secondsPlayed": 6554
+        },
+        {
+          "name": "Timeless (feat. Playboi Carti)",
+          "streamCount": 47,
+          "secondsPlayed": 12033
+        },
+        {
+          "name": "MONTAGEM FIM ESTRELAR - SUPER SLOWED",
+          "streamCount": 43,
+          "secondsPlayed": 9760
+        },
+        {
+          "name": "Zeek's Plan",
+          "streamCount": 42,
+          "secondsPlayed": 9768
+        },
+        {
+          "name": "Alternative Outro",
+          "streamCount": 31,
+          "secondsPlayed": 8052
+        },
+        {
+          "name": "i like the way you kiss me - slowed down",
+          "streamCount": 31,
+          "secondsPlayed": 5213
+        },
+        {
+          "name": "DEATH RATTLE - SLOW VERSION",
+          "streamCount": 30,
+          "secondsPlayed": 6199
+        },
+        {
+          "name": "Cuando se te moja la tarea 2 - Super Slowed",
+          "streamCount": 28,
+          "secondsPlayed": 6123
+        },
+        {
+          "name": "Shingeki Vn - Pf 20130524 Kyojin",
+          "streamCount": 26,
+          "secondsPlayed": 4838
+        }
+      ],
+      "topArtists": [
+        {
+          "name": "KOHTA YAMAMOTO",
+          "streamCount": 85,
+          "secondsPlayed": 18893
+        },
+        {
+          "name": "Gesaffelstein",
+          "streamCount": 76,
+          "secondsPlayed": 7121
+        },
+        {
+          "name": "vyrval",
+          "streamCount": 55,
+          "secondsPlayed": 6554
+        },
+        {
+          "name": "The Weeknd",
+          "streamCount": 49,
+          "secondsPlayed": 12482
+        },
+        {
+          "name": "FR3ST",
+          "streamCount": 43,
+          "secondsPlayed": 9760
+        },
+        {
+          "name": "LDRR",
+          "streamCount": 38,
+          "secondsPlayed": 8067
+        },
+        {
+          "name": "Sawano Hiroyuki",
+          "streamCount": 36,
+          "secondsPlayed": 6540
+        },
+        {
+          "name": "LUCKI",
+          "streamCount": 31,
+          "secondsPlayed": 8052
+        },
+        {
+          "name": "Miguel Angeles",
+          "streamCount": 31,
+          "secondsPlayed": 6412
+        },
+        {
+          "name": "10X",
+          "streamCount": 31,
+          "secondsPlayed": 5213
+        }
+      ],
+      "topGenres": [
+        {
+          "name": "phonk",
+          "streamCount": 244,
+          "secondsPlayed": 64874
+        },
+        {
+          "name": "brazilian funk",
+          "streamCount": 100,
+          "secondsPlayed": 32431
+        },
+        {
+          "name": "anime",
+          "streamCount": 68,
+          "secondsPlayed": 27250
+        },
+        {
+          "name": "synthwave",
+          "streamCount": 57,
+          "secondsPlayed": 16352
+        },
+        {
+          "name": "funk",
+          "streamCount": 58,
+          "secondsPlayed": 15696
+        },
+        {
+          "name": "electronic",
+          "streamCount": 47,
+          "secondsPlayed": 15650
+        },
+        {
+          "name": "lo-fi",
+          "streamCount": 91,
+          "secondsPlayed": 14813
+        },
+        {
+          "name": "jumpstyle",
+          "streamCount": 24,
+          "secondsPlayed": 13149
+        },
+        {
+          "name": "drift phonk",
+          "streamCount": 69,
+          "secondsPlayed": 11355
+        }
+      ],
+      "timeOfDayStats": [
+        {
+          "period": "late_evening",
+          "secondsPlayed": 21846
+        },
+        {
+          "period": "afternoon",
+          "secondsPlayed": 44275
+        },
+        {
+          "period": "morning",
+          "secondsPlayed": 34993
+        },
+        {
+          "period": "evening",
+          "secondsPlayed": 55202
+        },
+        {
+          "period": "early_morning",
+          "secondsPlayed": 23004
+        },
+        {
+          "period": "night",
+          "secondsPlayed": 13308
+        }
+      ]
+    },
+    {
+      "date": "2024-10",
+      "streamCount": 1026,
+      "secondsPlayed": 138251,
+      "topTracks": [
+        {
+          "name": "Ever Now",
+          "streamCount": 272,
+          "secondsPlayed": 25868
+        },
+        {
+          "name": "Ultra Vuk - Slowed+Reverb",
+          "streamCount": 59,
+          "secondsPlayed": 6330
+        },
+        {
+          "name": "x-pulso",
+          "streamCount": 43,
+          "secondsPlayed": 4029
+        },
+        {
+          "name": "x-pulso - Slowed",
+          "streamCount": 31,
+          "secondsPlayed": 2914
+        },
+        {
+          "name": "DEATH RATTLE - SLOW VERSION",
+          "streamCount": 20,
+          "secondsPlayed": 4267
+        },
+        {
+          "name": "Divine Failure",
+          "streamCount": 19,
+          "secondsPlayed": 2970
+        },
+        {
+          "name": "She Know What She Wanted - Jersey Club Remix Slowed",
+          "streamCount": 15,
+          "secondsPlayed": 1801
+        },
+        {
+          "name": "Wish - Slowed",
+          "streamCount": 15,
+          "secondsPlayed": 2746
+        },
+        {
+          "name": "x-pulso - Ultra Slowed",
+          "streamCount": 14,
+          "secondsPlayed": 1564
+        },
+        {
+          "name": "x-pulso - Sped Up",
+          "streamCount": 13,
+          "secondsPlayed": 1035
+        }
+      ],
+      "topArtists": [
+        {
+          "name": "Gesaffelstein",
+          "streamCount": 272,
+          "secondsPlayed": 25868
+        },
+        {
+          "name": "EVILDXER",
+          "streamCount": 101,
+          "secondsPlayed": 9542
+        },
+        {
+          "name": "TRASHXRL",
+          "streamCount": 67,
+          "secondsPlayed": 7344
+        },
+        {
+          "name": "MC LyC4N",
+          "streamCount": 59,
+          "secondsPlayed": 6330
+        },
+        {
+          "name": "mikeeysmind",
+          "streamCount": 21,
+          "secondsPlayed": 3339
+        },
+        {
+          "name": "Miguel Angeles",
+          "streamCount": 20,
+          "secondsPlayed": 4267
+        },
+        {
+          "name": "Funkmane DJ",
+          "streamCount": 59,
+          "secondsPlayed": 6330
+        },
+        {
+          "name": "Diplo",
+          "streamCount": 19,
+          "secondsPlayed": 3446
+        },
+        {
+          "name": "LDRR",
+          "streamCount": 17,
+          "secondsPlayed": 3786
+        },
+        {
+          "name": "vyrval",
+          "streamCount": 16,
+          "secondsPlayed": 2779
+        }
+      ],
+      "topGenres": [
+        {
+          "name": "lo-fi",
+          "streamCount": 6,
+          "secondsPlayed": 763
+        },
+        {
+          "name": "electronic",
+          "streamCount": 3,
+          "secondsPlayed": 604
+        },
+        {
+          "name": "lo-fi beats",
+          "streamCount": 4,
+          "secondsPlayed": 551
+        },
+        {
+          "name": "chill beats",
+          "streamCount": 4,
+          "secondsPlayed": 443
+        },
+        {
+          "name": "idm",
+          "streamCount": 1,
+          "secondsPlayed": 392
+        },
+        {
+          "name": "chill instrumental",
+          "streamCount": 3,
+          "secondsPlayed": 387
+        },
+        {
+          "name": "anime",
+          "streamCount": 2,
+          "secondsPlayed": 383
+        },
+        {
+          "name": "jersey club",
+          "streamCount": 2,
+          "secondsPlayed": 325
+        },
+        {
+          "name": "rap",
+          "streamCount": 2,
+          "secondsPlayed": 296
+        }
+      ],
+      "timeOfDayStats": [
+      ]
+    },
+    {
+      "date": "2024-09",
+      "streamCount": 995,
+      "secondsPlayed": 156891,
+      "topTracks": [
+        {
+          "name": "Ultra Vuk - Slowed+Reverb",
+          "streamCount": 81,
+          "secondsPlayed": 8871
+        },
+        {
+          "name": "✻H+3+ЯД✻7luCJIo0T6... (second drop + super slowed)",
+          "streamCount": 32,
+          "secondsPlayed": 3706
+        },
+        {
+          "name": "DICE AND ROLL - Slowed & Reverbed",
+          "streamCount": 21,
+          "secondsPlayed": 2887
+        },
+        {
+          "name": "savior",
+          "streamCount": 20,
+          "secondsPlayed": 2523
+        },
+        {
+          "name": "Amen Ghost",
+          "streamCount": 20,
+          "secondsPlayed": 1969
+        },
+        {
+          "name": "Twilight",
+          "streamCount": 19,
+          "secondsPlayed": 2070
+        },
+        {
+          "name": "She Know What She Wanted - Jersey Club Remix Slowed",
+          "streamCount": 19,
+          "secondsPlayed": 2067
+        },
+        {
+          "name": "Disaster - Slowed + Reverb",
+          "streamCount": 19,
+          "secondsPlayed": 1808
+        },
+        {
+          "name": "Did It First - Instrumental",
+          "streamCount": 19,
+          "secondsPlayed": 2096
+        },
+        {
+          "name": "Hero",
+          "streamCount": 17,
+          "secondsPlayed": 2087
+        }
+      ],
+      "topArtists": [
+        {
+          "name": "TRASHXRL",
+          "streamCount": 104,
+          "secondsPlayed": 11813
+        },
+        {
+          "name": "vyrval",
+          "streamCount": 43,
+          "secondsPlayed": 6498
+        },
+        {
+          "name": "MC LyC4N",
+          "streamCount": 81,
+          "secondsPlayed": 8871
+        },
+        {
+          "name": "Laevi",
+          "streamCount": 39,
+          "secondsPlayed": 4483
+        },
+        {
+          "name": "LDRR",
+          "streamCount": 31,
+          "secondsPlayed": 6908
+        },
+        {
+          "name": "Home",
+          "streamCount": 28,
+          "secondsPlayed": 5833
+        },
+        {
+          "name": "Funkmane DJ",
+          "streamCount": 81,
+          "secondsPlayed": 8871
+        },
+        {
+          "name": "ODECORE",
+          "streamCount": 22,
+          "secondsPlayed": 3045
+        },
+        {
+          "name": "KSLV Noh",
+          "streamCount": 22,
+          "secondsPlayed": 2060
+        },
+        {
+          "name": "Novulent",
+          "streamCount": 20,
+          "secondsPlayed": 2523
+        }
+      ],
+      "topGenres": [
+      ],
+      "timeOfDayStats": [
+      ]
+    },
+    {
+      "date": "2024-08",
+      "streamCount": 1120,
+      "secondsPlayed": 177405,
+      "topTracks": [
+        {
+          "name": "✻H+3+ЯД✻7luCJIo0T6... (second drop + super slowed)",
+          "streamCount": 104,
+          "secondsPlayed": 12351
+        },
+        {
+          "name": "savior",
+          "streamCount": 43,
+          "secondsPlayed": 5485
+        },
+        {
+          "name": "Ultra Vuk - Slowed+Reverb",
+          "streamCount": 36,
+          "secondsPlayed": 3854
+        },
+        {
+          "name": "Phonky Town",
+          "streamCount": 32,
+          "secondsPlayed": 4269
+        },
+        {
+          "name": "Disaster - Slowed + Reverb",
+          "streamCount": 25,
+          "secondsPlayed": 2526
+        },
+        {
+          "name": "Cuando se te moja la tarea 2 - Super Slowed",
+          "streamCount": 21,
+          "secondsPlayed": 4903
+        },
+        {
+          "name": "Cuando Se Te Moja La Tarea - Super Slowed",
+          "streamCount": 20,
+          "secondsPlayed": 4173
+        },
+        {
+          "name": "Amen Ghost",
+          "streamCount": 20,
+          "secondsPlayed": 2035
+        },
+        {
+          "name": "DICE AND ROLL - Slowed & Reverbed",
+          "streamCount": 20,
+          "secondsPlayed": 2919
+        },
+        {
+          "name": "EEYUH! (Irokz Remix Super Slowed)",
+          "streamCount": 18,
+          "secondsPlayed": 3026
+        }
+      ],
+      "topArtists": [
+        {
+          "name": "vyrval",
+          "streamCount": 120,
+          "secondsPlayed": 16006
+        },
+        {
+          "name": "TRASHXRL",
+          "streamCount": 50,
+          "secondsPlayed": 5671
+        },
+        {
+          "name": "LDRR",
+          "streamCount": 46,
+          "secondsPlayed": 10126
+        },
+        {
+          "name": "Novulent",
+          "streamCount": 43,
+          "secondsPlayed": 5485
+        },
+        {
+          "name": "KSLV Noh",
+          "streamCount": 37,
+          "secondsPlayed": 3591
+        },
+        {
+          "name": "PlayaPhonk",
+          "streamCount": 32,
+          "secondsPlayed": 4269
+        },
+        {
+          "name": "Yvetzal",
+          "streamCount": 23,
+          "secondsPlayed": 4498
+        },
+        {
+          "name": "Balmorhea",
+          "streamCount": 21,
+          "secondsPlayed": 6825
+        },
+        {
+          "name": "ODECORE",
+          "streamCount": 21,
+          "secondsPlayed": 3077
+        },
+        {
+          "name": "Home",
+          "streamCount": 20,
+          "secondsPlayed": 3980
+        }
+      ],
+      "topGenres": [
+      ],
+      "timeOfDayStats": [
+      ]
+    },
+    {
+      "date": "2024-07",
+      "streamCount": 1220,
+      "secondsPlayed": 209924,
+      "topTracks": [
+        {
+          "name": "Ultra Vuk - Slowed+Reverb",
+          "streamCount": 124,
+          "secondsPlayed": 13584
+        },
+        {
+          "name": "Cuando se te moja la tarea 2 - Slowed",
+          "streamCount": 65,
+          "secondsPlayed": 13072
+        },
+        {
+          "name": "Dream Space",
+          "streamCount": 55,
+          "secondsPlayed": 8906
+        },
+        {
+          "name": "Cuando se te moja la tarea 2 - Super Slowed",
+          "streamCount": 47,
+          "secondsPlayed": 12136
+        },
+        {
+          "name": "505",
+          "streamCount": 34,
+          "secondsPlayed": 7885
+        },
+        {
+          "name": "She Know What She Wanted - Jersey Club Remix Slowed",
+          "streamCount": 32,
+          "secondsPlayed": 4282
+        },
+        {
+          "name": "Purpose Is Glorious",
+          "streamCount": 26,
+          "secondsPlayed": 3787
+        },
+        {
+          "name": "i like the way you kiss me - slowed down",
+          "streamCount": 26,
+          "secondsPlayed": 4548
+        },
+        {
+          "name": "Twilight",
+          "streamCount": 26,
+          "secondsPlayed": 2816
+        },
+        {
+          "name": "Hero",
+          "streamCount": 25,
+          "secondsPlayed": 3088
+        }
+      ],
+      "topArtists": [
+        {
+          "name": "TRASHXRL",
+          "streamCount": 141,
+          "secondsPlayed": 15848
+        },
+        {
+          "name": "LDRR",
+          "streamCount": 129,
+          "secondsPlayed": 30094
+        },
+        {
+          "name": "MC LyC4N",
+          "streamCount": 124,
+          "secondsPlayed": 13584
+        },
+        {
+          "name": "DVRST",
+          "streamCount": 56,
+          "secondsPlayed": 9085
+        },
+        {
+          "name": "Funkmane DJ",
+          "streamCount": 124,
+          "secondsPlayed": 13584
+        },
+        {
+          "name": "Arctic Monkeys",
+          "streamCount": 36,
+          "secondsPlayed": 8207
+        },
+        {
+          "name": "Godard",
+          "streamCount": 32,
+          "secondsPlayed": 4282
+        },
+        {
+          "name": "Yvetzal",
+          "streamCount": 27,
+          "secondsPlayed": 5851
+        },
+        {
+          "name": "10X",
+          "streamCount": 26,
+          "secondsPlayed": 4548
+        },
+        {
+          "name": "Natalie Holt",
+          "streamCount": 26,
+          "secondsPlayed": 3787
+        }
+      ],
+      "topGenres": [
+      ],
+      "timeOfDayStats": [
+      ]
+    },
+    {
+      "date": "2024-06",
+      "streamCount": 1395,
+      "secondsPlayed": 215235,
+      "topTracks": [
+        {
+          "name": "Ultra Vuk - Slowed+Reverb",
+          "streamCount": 178,
+          "secondsPlayed": 18896
+        },
+        {
+          "name": "i like the way you kiss me - slowed down",
+          "streamCount": 72,
+          "secondsPlayed": 12037
+        },
+        {
+          "name": "Twilight",
+          "streamCount": 71,
+          "secondsPlayed": 8212
+        },
+        {
+          "name": "EEYUH! (Irokz Remix Super Slowed)",
+          "streamCount": 51,
+          "secondsPlayed": 8118
+        },
+        {
+          "name": "Money Money, Green Green - Slowed",
+          "streamCount": 50,
+          "secondsPlayed": 5435
+        },
+        {
+          "name": "MILLION DOLLAR BABY",
+          "streamCount": 36,
+          "secondsPlayed": 5172
+        },
+        {
+          "name": "RAPTURE - Slowed + Reverb",
+          "streamCount": 33,
+          "secondsPlayed": 5761
+        },
+        {
+          "name": "Memory Reboot x Fainted",
+          "streamCount": 32,
+          "secondsPlayed": 6182
+        },
+        {
+          "name": "Washing Machine Heart",
+          "streamCount": 30,
+          "secondsPlayed": 3541
+        },
+        {
+          "name": "Purpose Is Glorious",
+          "streamCount": 28,
+          "secondsPlayed": 5196
+        }
+      ],
+      "topArtists": [
+        {
+          "name": "TRASHXRL",
+          "streamCount": 230,
+          "secondsPlayed": 25403
+        },
+        {
+          "name": "MC LyC4N",
+          "streamCount": 178,
+          "secondsPlayed": 18896
+        },
+        {
+          "name": "10X",
+          "streamCount": 72,
+          "secondsPlayed": 12037
+        },
+        {
+          "name": "GRAVECHILL",
+          "streamCount": 71,
+          "secondsPlayed": 8212
+        },
+        {
+          "name": "Funkmane DJ",
+          "streamCount": 178,
+          "secondsPlayed": 18896
+        },
+        {
+          "name": "HR",
+          "streamCount": 51,
+          "secondsPlayed": 8118
+        },
+        {
+          "name": "you lost",
+          "streamCount": 50,
+          "secondsPlayed": 5435
+        },
+        {
+          "name": "Home",
+          "streamCount": 47,
+          "secondsPlayed": 9707
+        },
+        {
+          "name": "Eternxlkz",
+          "streamCount": 40,
+          "secondsPlayed": 3833
+        },
+        {
+          "name": "Tommy Richman",
+          "streamCount": 36,
+          "secondsPlayed": 5172
+        }
+      ],
+      "topGenres": [
+      ],
+      "timeOfDayStats": [
+      ]
+    },
+    {
+      "date": "2024-05",
+      "streamCount": 1277,
+      "secondsPlayed": 196716,
+      "topTracks": [
+        {
+          "name": "AUTOMOTIVO PA PA PAPAI - Slowed",
+          "streamCount": 71,
+          "secondsPlayed": 4859
+        },
+        {
+          "name": "Sequencia da Orquestra 2.0 - Slowed",
+          "streamCount": 61,
+          "secondsPlayed": 8280
+        },
+        {
+          "name": "a bird's last look - Jersey Remix",
+          "streamCount": 50,
+          "secondsPlayed": 3213
+        },
+        {
+          "name": "EEYUH! (Irokz Remix Super Slowed)",
+          "streamCount": 49,
+          "secondsPlayed": 8594
+        },
+        {
+          "name": "MASHA ULTRAFUNK - SLOWED",
+          "streamCount": 49,
+          "secondsPlayed": 4973
+        },
+        {
+          "name": "RAPTURE - Slowed + Reverb",
+          "streamCount": 45,
+          "secondsPlayed": 8334
+        },
+        {
+          "name": "MONTAGEM DIAMANTE ROSA - SLOWED",
+          "streamCount": 42,
+          "secondsPlayed": 4670
+        },
+        {
+          "name": "Orquestra Maldita - Slowed+reverb",
+          "streamCount": 41,
+          "secondsPlayed": 6014
+        },
+        {
+          "name": "Orquestra Maldita",
+          "streamCount": 40,
+          "secondsPlayed": 4652
+        },
+        {
+          "name": "Lost Memory",
+          "streamCount": 33,
+          "secondsPlayed": 4560
+        }
+      ],
+      "topArtists": [
+        {
+          "name": "TRASHXRL",
+          "streamCount": 158,
+          "secondsPlayed": 20744
+        },
+        {
+          "name": "DJ RIO",
+          "streamCount": 71,
+          "secondsPlayed": 4859
+        },
+        {
+          "name": "Luke Willies",
+          "streamCount": 50,
+          "secondsPlayed": 3213
+        },
+        {
+          "name": "HR",
+          "streamCount": 49,
+          "secondsPlayed": 8594
+        },
+        {
+          "name": "HISTED",
+          "streamCount": 49,
+          "secondsPlayed": 4973
+        },
+        {
+          "name": "INTERWORLD",
+          "streamCount": 48,
+          "secondsPlayed": 8834
+        },
+        {
+          "name": "0to8",
+          "streamCount": 78,
+          "secondsPlayed": 5665
+        },
+        {
+          "name": "vtze archive",
+          "streamCount": 42,
+          "secondsPlayed": 4670
+        },
+        {
+          "name": "Mc Delux",
+          "streamCount": 82,
+          "secondsPlayed": 10762
+        },
+        {
+          "name": "Yeat",
+          "streamCount": 39,
+          "secondsPlayed": 6020
+        }
+      ],
+      "topGenres": [
+      ],
+      "timeOfDayStats": [
+      ]
+    },
+    {
+      "date": "2024-04",
+      "streamCount": 2127,
+      "secondsPlayed": 366441,
+      "topTracks": [
+        {
+          "name": "i like the way you kiss me - slowed down",
+          "streamCount": 70,
+          "secondsPlayed": 12799
+        },
+        {
+          "name": "Happy Nation",
+          "streamCount": 64,
+          "secondsPlayed": 14959
+        },
+        {
+          "name": "Sequencia da Orquestra 2.0 - Slowed",
+          "streamCount": 55,
+          "secondsPlayed": 7817
+        },
+        {
+          "name": "there is light in us",
+          "streamCount": 32,
+          "secondsPlayed": 6687
+        },
+        {
+          "name": "DIKA VIKA - Slowed",
+          "streamCount": 32,
+          "secondsPlayed": 4829
+        },
+        {
+          "name": "She Know What She Wanted - Jersey Club Remix Slowed",
+          "streamCount": 29,
+          "secondsPlayed": 4028
+        },
+        {
+          "name": "Ultra Vuk - Slowed+Reverb",
+          "streamCount": 27,
+          "secondsPlayed": 3042
+        },
+        {
+          "name": "noir - sl0wed down",
+          "streamCount": 27,
+          "secondsPlayed": 3313
+        },
+        {
+          "name": "After Dark",
+          "streamCount": 26,
+          "secondsPlayed": 6309
+        },
+        {
+          "name": "Breathe",
+          "streamCount": 25,
+          "secondsPlayed": 4008
+        }
+      ],
+      "topArtists": [
+        {
+          "name": "TRASHXRL",
+          "streamCount": 91,
+          "secondsPlayed": 11923
+        },
+        {
+          "name": "Home",
+          "streamCount": 81,
+          "secondsPlayed": 16003
+        },
+        {
+          "name": "Laevi",
+          "streamCount": 92,
+          "secondsPlayed": 10939
+        },
+        {
+          "name": "10X",
+          "streamCount": 70,
+          "secondsPlayed": 12799
+        },
+        {
+          "name": "Ace of Base",
+          "streamCount": 64,
+          "secondsPlayed": 14959
+        },
+        {
+          "name": "Fleeky",
+          "streamCount": 50,
+          "secondsPlayed": 5390
+        },
+        {
+          "name": "Yeat",
+          "streamCount": 46,
+          "secondsPlayed": 6958
+        },
+        {
+          "name": "Vacations",
+          "streamCount": 42,
+          "secondsPlayed": 7536
+        },
+        {
+          "name": "Vyn",
+          "streamCount": 48,
+          "secondsPlayed": 7293
+        },
+        {
+          "name": "Eternxlkz",
+          "streamCount": 40,
+          "secondsPlayed": 4603
+        }
+      ],
+      "topGenres": [
+      ],
+      "timeOfDayStats": [
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "date": "2025-03-09",
+      "highlightType": "MILESTONE",
+      "multiEntityMilestoneHighlight": {
+        "entities": [
+          "Dj RxdDxath",
+          "Dj pablynh da 017",
+          "Lady Gaga",
+          "MONTAGEM FELICIDADE EXPRESSIVA 4.0 - Ultra Slowed",
+          "Just Dance",
+          "Protection Charm",
+          "Timeless (feat Playboi Carti)",
+          "Around the World",
+          "Space Song (Beach House Cover)"
+        ],
+        "milestoneListeningSeconds": 32617
+      }
+    },
+    {
+      "date": "2025-03-02",
+      "highlightType": "ON_THIS_PERIOD",
+      "onThisPeriodHighlight": {
+        "entity": "ENOUGH! - Slowed + Reverb",
+        "nostalgiaPeriod": "YEAR",
+        "nostalgiaUnitsAgo": 1
+      }
+    },
+    {
+      "date": "2025-02-23",
+      "highlightType": "TOP_LISTENER",
+      "topListenerHighlight": {
+        "entity": "Where Is My Mind? - 2007 Remaster",
+        "topPercentile": 0.014809085716646084
+      }
+    },
+    {
+      "date": "2025-02-16",
+      "highlightType": "STREAKS",
+      "streaksHighlight": {
+        "entity": "Crisis",
+        "dayStreaks": 4
+      }
+    },
+    {
+      "date": "2025-02-09",
+      "highlightType": "FIRST_TO_DISCOVER",
+      "firstToDiscoverHighlight": {
+        "entity": "オトノケ - Otonoke",
+        "country": "IN",
+        "position": 7364
+      }
+    },
+    {
+      "date": "2025-02-02",
+      "highlightType": "MILESTONE",
+      "milestoneHighlight": {
+        "entity": "Rihanna",
+        "milestoneListeningSeconds": 19768
+      }
+    },
+    {
+      "date": "2025-02",
+      "highlightType": "ON_REPEAT",
+      "onRepeatHighlight": {
+        "entity": "Breakin' Dishes",
+        "streamCount": 72
+      }
+    },
+    {
+      "date": "2025-01-26",
+      "highlightType": "ON_THIS_PERIOD",
+      "onThisPeriodHighlight": {
+        "entity": "telepatía",
+        "nostalgiaPeriod": "YEAR",
+        "nostalgiaUnitsAgo": 1
+      }
+    },
+    {
+      "date": "2025-01-19",
+      "highlightType": "ON_REPEAT",
+      "onRepeatHighlight": {
+        "entity": "if god didnt want us to snort worms he wouldn't have made them cylindrical!",
+        "streamCount": 23
+      }
+    },
+    {
+      "date": "2025-01-12",
+      "highlightType": "TOP_LISTENER",
+      "topListenerHighlight": {
+        "entity": "See You Again (feat. Kali Uchis)",
+        "topPercentile": 0.0014476650309010746
+      }
+    },
+    {
+      "date": "2025-01-05",
+      "highlightType": "STREAKS",
+      "streaksHighlight": {
+        "entity": "After Dark",
+        "dayStreaks": 5
+      }
+    },
+    {
+      "date": "2025-01",
+      "highlightType": "UNLIKE_COMBINATION",
+      "unlikeCombinationHighlight": {
+        "firstEntity": "SUPER BEAVER",
+        "secondEntity": "Alles Club"
+      }
+    },
+    {
+      "date": "2024-12-29",
+      "highlightType": "UNLIKE_COMBINATION",
+      "unlikeCombinationHighlight": {
+        "firstEntity": "シアワセ",
+        "secondEntity": "We Are The People"
+      }
+    },
+    {
+      "date": "2024-12-22",
+      "highlightType": "PROPORTION_LISTENING_ENTITY",
+      "proportionListeningHighlight": {
+        "entity": "Snow Strippers",
+        "listeningPercentage": 20.575134027120782
+      }
+    },
+    {
+      "date": "2024-12-15",
+      "highlightType": "ON_REPEAT",
+      "onRepeatHighlight": {
+        "entity": "オトノケ - Otonoke",
+        "streamCount": 26
+      }
+    },
+    {
+      "date": "2024-12-08",
+      "highlightType": "TOP_LISTENER",
+      "topListenerHighlight": {
+        "entity": "Washing Machine Heart",
+        "topPercentile": 0.0021796987515332127
+      }
+    },
+    {
+      "date": "2024-12-01",
+      "highlightType": "ON_THIS_PERIOD",
+      "onThisPeriodHighlight": {
+        "entity": "Around the World",
+        "nostalgiaPeriod": "YEAR",
+        "nostalgiaUnitsAgo": 1
+      }
+    },
+    {
+      "date": "2024-12",
+      "highlightType": "ON_THIS_PERIOD",
+      "onThisPeriodHighlight": {
+        "entity": "Run, Jump, Fight",
+        "nostalgiaPeriod": "YEAR",
+        "nostalgiaUnitsAgo": 1
+      }
+    },
+    {
+      "date": "2024-11-24",
+      "highlightType": "YOU_STAND_OUT",
+      "youStandOutHighlight": {
+        "entity": "The Weeknd",
+        "country": "IN",
+        "secondsPlayed": 7196,
+        "marketAvgSecondsPlayed": 905.9086
+      }
+    },
+    {
+      "date": "2024-11-17",
+      "highlightType": "UNLIKE_COMBINATION",
+      "unlikeCombinationHighlight": {
+        "firstEntity": "redrose",
+        "secondEntity": "Kai Swervo"
+      }
+    },
+    {
+      "date": "2024-11-10",
+      "highlightType": "PROPORTION_LISTENING_ENTITY",
+      "proportionListeningHighlight": {
+        "entity": "KOHTA YAMAMOTO",
+        "listeningPercentage": 36.75548589341693
+      }
+    },
+    {
+      "date": "2024-11-03",
+      "highlightType": "ON_REPEAT",
+      "onRepeatHighlight": {
+        "entity": "Ever Now",
+        "streamCount": 52
+      }
+    },
+    {
+      "date": "2024-11",
+      "highlightType": "STREAKS",
+      "streaksHighlight": {
+        "entity": "MONTAGEM FIM ESTRELAR - SUPER SLOWED",
+        "dayStreaks": 14
+      }
+    },
+    {
+      "date": "2024-10-27",
+      "highlightType": "ON_THIS_PERIOD",
+      "onThisPeriodHighlight": {
+        "entity": "Black",
+        "nostalgiaPeriod": "YEAR",
+        "nostalgiaUnitsAgo": 1
+      }
+    },
+    {
+      "date": "2024-10-20",
+      "highlightType": "STREAKS",
+      "streaksHighlight": {
+        "entity": "Ultra Vuk - Slowed+Reverb",
+        "dayStreaks": 4
+      }
+    },
+    {
+      "date": "2024-10-13",
+      "highlightType": "UNLIKE_COMBINATION",
+      "unlikeCombinationHighlight": {
+        "firstEntity": "Diplo",
+        "secondEntity": "Mc M4"
+      }
+    },
+    {
+      "date": "2024-10-06",
+      "highlightType": "ON_REPEAT",
+      "onRepeatHighlight": {
+        "entity": "Ultra Vuk - Slowed+Reverb",
+        "streamCount": 13
+      }
+    },
+    {
+      "date": "2024-10",
+      "highlightType": "TOP_LISTENER",
+      "topListenerHighlight": {
+        "entity": "Gesaffelstein",
+        "topPercentile": 1.859131905631355E-5
+      }
+    },
+    {
+      "date": "2024-09-29",
+      "highlightType": "TOP_LISTENER",
+      "topListenerHighlight": {
+        "entity": "Laevi",
+        "topPercentile": 0.00861108297031709
+      }
+    },
+    {
+      "date": "2024-09-22",
+      "highlightType": "PROPORTION_LISTENING_ENTITY",
+      "proportionListeningHighlight": {
+        "entity": "spotify:playlist:37i9dQZF1EpnSFpFocvY1C",
+        "listeningPercentage": 49.22359490209483
+      }
+    },
+    {
+      "date": "2024-09-15",
+      "highlightType": "ON_THIS_PERIOD",
+      "onThisPeriodHighlight": {
+        "entity": "The Fall of Marley",
+        "nostalgiaPeriod": "YEAR",
+        "nostalgiaUnitsAgo": 1
+      }
+    },
+    {
+      "date": "2024-09-08",
+      "highlightType": "STREAKS",
+      "streaksHighlight": {
+        "entity": "Did It First - Instrumental",
+        "dayStreaks": 5
+      }
+    },
+    {
+      "date": "2024-09-01",
+      "highlightType": "UNLIKE_COMBINATION",
+      "unlikeCombinationHighlight": {
+        "firstEntity": "Gwen Stefani",
+        "secondEntity": "Machinefabriek"
+      }
+    },
+    {
+      "date": "2024-09",
+      "highlightType": "MILESTONE",
+      "multiEntityMilestoneHighlight": {
+        "entities": [
+          "TRASHXRL",
+          "MC LyC4N",
+          "Funkmane DJ",
+          "Ultra Vuk - Slowed+Reverb",
+          "Space Song (Beach House Cover)",
+          "✻H+3+ЯД✻7luCJIo0T6... (second drop + super slowed)",
+          "Swing Lynn - Slowed Version",
+          "Around the World",
+          "Luxurious"
+        ],
+        "milestoneListeningSeconds": 156410
+      }
+    },
+    {
+      "date": "2024-08-25",
+      "highlightType": "TOP_LISTENER",
+      "topListenerHighlight": {
+        "entity": "Around the World",
+        "topPercentile": 0.008238241142983946
+      }
+    }
+  ]
+}
